@@ -35,9 +35,11 @@ Buka terminal di dalam folder proyek.
     python -m venv .venv
     .venv\Scripts\activate
     pip install -r requirements.txt
-Tanda (.venv) di awal baris terminal berarti lingkungan sudah aktif.
+Tanda (.venv) di awal baris terminal berarti lingkungan sudah diaktif.
 
-5. MELATIH MODEL
+
+
+6. MELATIH MODEL
 Jalankan:
     python train.py
 Proses memakan sekitar 3 sampai 15 menit dan terminal terlihat diam beberapa
@@ -45,13 +47,13 @@ saat; itu normal. Setelah muncul tulisan "Selesai", terbentuk:
   models/   model terlatih dan informasi kategori
   outputs/  tabel hasil (CSV) dan grafik (PNG)
 
-6. MENJALANKAN APLIKASI
+7. MENJALANKAN APLIKASI
 Pada terminal yang sama (lingkungan virtual aktif), jalankan:
     python -m streamlit run app.py
 Browser akan terbuka di http://localhost:8501. Jika diminta email, tekan Enter.
 Untuk berhenti, tekan Ctrl+C di terminal.
 
-7. CARA MEMAKAI APLIKASI
+8. CARA MEMAKAI APLIKASI
   1. Pilih Kelas kendaraan, Transmisi, dan Jenis bahan bakar.
      (Kode bahan bakar: X = bensin reguler, Z = bensin premium, D = diesel,
       E = etanol E85)
